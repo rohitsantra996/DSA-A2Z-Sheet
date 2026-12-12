@@ -38,3 +38,23 @@ class Solution {
         solve(index + 1, nums, temp, ans);
     }
 }
+
+
+
+
+/*
+ * Pattern: Pick / Not Pick
+ *
+ * 1. Subsets (Power Set)
+ * 2. Subsets II
+ * 3. Generate All Subsequences
+ * 4. Subset Sum I
+ * 5. Subsequence with Sum K
+ * 6. Count Subsequences with Sum K
+ * 7. Combination Sum
+ * 8. Combination Sum II
+ * 9. Combination Sum III
+ * 10. Partition Equal Subset Sum
+ * 11. Minimum Subset Sum Difference
+ * 12. 0/1 Knapsack
+ */
